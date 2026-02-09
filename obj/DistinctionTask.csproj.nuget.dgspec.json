@@ -1,0 +1,83 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Jesmine\\Documents - Copy\\Bachelors of Computer Science\\OOP (C# C++)\\DistinctionTask (the absolutely legendary final)\\DistinctionTask\\DistinctionTask.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Jesmine\\Documents - Copy\\Bachelors of Computer Science\\OOP (C# C++)\\DistinctionTask (the absolutely legendary final)\\DistinctionTask\\DistinctionTask.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Jesmine\\Documents - Copy\\Bachelors of Computer Science\\OOP (C# C++)\\DistinctionTask (the absolutely legendary final)\\DistinctionTask\\DistinctionTask.csproj",
+        "projectName": "DistinctionTask",
+        "projectPath": "C:\\Users\\Jesmine\\Documents - Copy\\Bachelors of Computer Science\\OOP (C# C++)\\DistinctionTask (the absolutely legendary final)\\DistinctionTask\\DistinctionTask.csproj",
+        "packagesPath": "C:\\Users\\Jesmine\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Jesmine\\Documents - Copy\\Bachelors of Computer Science\\OOP (C# C++)\\DistinctionTask (the absolutely legendary final)\\DistinctionTask\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Jesmine\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[15.5.0, )"
+            },
+            "NUnit": {
+              "target": "Package",
+              "version": "[3.9.0, )"
+            },
+            "NUnit.Console": {
+              "target": "Package",
+              "version": "[3.11.1, )"
+            },
+            "NUnit3TestAdapter": {
+              "target": "Package",
+              "version": "[3.9.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.400\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
